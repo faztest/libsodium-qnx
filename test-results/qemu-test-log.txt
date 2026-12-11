@@ -1,0 +1,155 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+2EFCADB0+2EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 ----> Mounting file systems
+ Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+mount: Can't mount /boot (type qnx6) 
+mount: Possible reason: Invalid argument 
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:22
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+uname -a
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+# ls /data/sodium-test | wc -l
+205
+# sh /data/sodium-test/run-tests.sh
+PASS aead_aegis128l
+PASS aead_aegis256
+PASS aead_aes256gcm
+PASS aead_aes256gcm2
+PASS aead_chacha20poly1305
+PASS aead_chacha20poly13052
+PASS aead_xchacha20poly1305
+PASS auth
+PASS auth2
+PASS auth3
+PASS auth5
+PASS auth6
+PASS auth7
+PASS box
+PASS box2
+PASS box7
+PASS box8
+PASS box_easy
+PASS box_easy2
+PASS box_seal
+PASS box_seed
+PASS chacha20
+PASS codecs
+PASS codecs2
+PASS codecs3
+PASS core1
+PASS core2
+PASS core3
+PASS core4
+PASS core5
+PASS core6
+PASS core_ed25519
+PASS core_keccak1600
+PASS core_ristretto255
+PASS ed25519_convert
+PASS generichash
+PASS generichash2
+PASS generichash3
+PASS hash
+PASS hash3
+PASS hash_sha3256
+PASS hash_sha3512
+PASS ipcrypt
+PASS kdf
+PASS kdf_hkdf
+PASS kdf_hkdf2
+PASS kdf_hkdf3
+PASS kdf_hkdf4
+PASS kem
+PASS kem_mlkem768
+PASS kem_xwing
+PASS keygen
+PASS kx
+PASS metamorphic
+PASS misuse
+PASS onetimeauth
+PASS onetimeauth2
+PASS onetimeauth7
+PASS pwhash_argon2i
+PASS pwhash_argon2id
+PASS pwhash_argon2id2
+PASS pwhash_scrypt
+PASS pwhash_scrypt_ll
+PASS randombytes
+PASS scalarmult
+PASS scalarmult2
+PASS scalarmult5
+PASS scalarmult6
+PASS scalarmult7
+PASS scalarmult8
+PASS scalarmult_ed25519
+PASS scalarmult_ristretto255
+PASS secretbox
+PASS secretbox2
+PASS secretbox7
+PASS secretbox8
+PASS secretbox_easy
+PASS secretbox_easy2
+PASS secretstream_xchacha20poly1305
+PASS shorthash
+PASS sign
+PASS siphashx24
+PASS sodium_core
+PASS sodium_utils
+PASS sodium_utils2 (rc-only, _exit design)
+PASS sodium_utils3 (rc-only, _exit design)
+PASS sodium_utils4
+PASS sodium_version
+PASS stream
+PASS stream2
+PASS stream3
+PASS stream4
+PASS stream5
+PASS stream6
+PASS verify1
+PASS xchacha20
+PASS xof2
+PASS xof_shake128
+PASS xof_shake256
+PASS xof_turboshake128
+PASS xof_turboshake256
+RESULT pass=101 fail=0 total=101
+FAILED:
+SODIUM-TESTS-DONE
+# shutdown -b
+
+
+
+
+
+
+
+
+
+                             Shutdown Complete
+                  It is now safe to reboot your computer
