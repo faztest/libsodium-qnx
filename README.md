@@ -26,7 +26,9 @@ evidence that the result actually runs on QNX.
   cross-compiles for `x86_64-pc-nto-qnx8.0.0` as-is; see
   `patches/README.md`.
 - Artifacts: `libsodium.so.26.4.0` (668 KB) and `libsodium.a` (946 KB),
-  ELF x86-64, interpreter `/usr/lib/ldqnx-64.so.2`.
+  ELF x86-64 for QNX. The upstream test executables link against the
+  shared library (NEEDED: `libsodium.so.26`, `libc.so.6`,
+  `libgcc_s.so.1`) with ELF interpreter `/usr/lib/ldqnx-64.so.2`.
 - Feature detection on QNX 8.0: `mlock`, `mprotect`, `posix_memalign`,
   `clock_gettime`, `memset_s`, pthreads (`-pthread`) and
   `_Thread_local` TLS are available. `arc4random`, `getrandom` and
